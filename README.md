@@ -1,6 +1,6 @@
 # HTML Tables Project
 
-A simple project to practice creating tables in HTML with CSS styling.
+A simple project to practice creating tables in HTML with CSS styling.https://zunairazainab088-coder.github.io/Table-in-HTML/
 
 ## Tables Included
 
